@@ -9,7 +9,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 B.Tech CSE @ Bennett University  
-- 💪 **1600+ DSA Problems Solved** across platforms  
+- 💪 **1700+ DSA Problems Solved** across platforms  
 - 🔥 **LeetCode Rating** (Max: 1950 (knight))  
 - 🎯 Focused on mastering **Data Structures & Algorithms**  
 - 🏆 Regular participant in LeetCode, Atcoder, CodeChef & Codeforces contests  
@@ -21,7 +21,7 @@
 
 | Platform | Problems/Rating |
 |---------|----------------|
-| **LeetCode** | 750+ problems solved • Max Rating: **1950** (knight) |
+| **LeetCode** | 800+ problems solved • Max Rating: **1950** (knight) |
 | **CodeChef** | Max Rating: **1658** (3 star)|
 | **Codeforces** | Rating: **1290** (Pupil) |
 
