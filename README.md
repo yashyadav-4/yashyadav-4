@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/yashyadav4">LinkedIn</a> •
   <a href="https://cppro.dev">CPPro</a> •
-  <a href="mailto:yash84927@gmail.com">Email</a>
 </p>
 
 ---
@@ -15,12 +13,10 @@
 ### 👨‍💻 About Me
 
 - 🎓 B.Tech CSE @ **Bennett University** (CGPA: 8.95/10.0)
-- 💼 Ex-Full Stack Developer Intern @ **Vexraa Pvt Ltd**
-- 💪 **1800+ DSA Problems Solved** across platforms
+- 💪 **1900+ DSA Problems Solved** across platforms
 - 🔥 **LeetCode Knight** (Max Rating: **1950**) & **CodeChef 3-Star**
 - 🏗️ Specializing in **backend engineering, distributed systems, and high-concurrency architectures**
 - 📜 Certified: **AWS Certified Cloud Practitioner** • **Docker Certified Associate** • **Intermediate PostgreSQL**
-- 🎯 Currently seeking **SDE Internship** opportunities
 
 ---
 
@@ -47,6 +43,6 @@
 Languages: C++, Go, Java, JavaScript (ES6+), SQL, Python
 Frontend & Backend: React.js, Tailwind CSS, Node.js, Express.js, GraphQL, BullMQ
 Databases & Messaging: PostgreSQL, MongoDB, Redis, Kafka
-Cloud & DevOps: AWS, Azure, Docker, Git, Prometheus, Grafana
+Cloud & DevOps: AWS, Azure, Docker, Git, Prometheus, Grafana, Nginx
 Core Concepts: Data Structures & Algorithms, OOP, System Design, Distributed Systems, Microservices, Concurrency
 
