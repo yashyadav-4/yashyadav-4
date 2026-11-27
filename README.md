@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cppro.dev">CPPro</a> •
+  <a href="https://cppro.dev">CPPro</a> 
 </p>
 
 ---
